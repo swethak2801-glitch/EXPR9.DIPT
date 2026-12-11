@@ -112,11 +112,6 @@ plt.show()
 ```
 
 
-## Developed By
-
-**Name:** PRIYANKA P
-
-**Register No:** 21224230212
 
 ## Output
 
